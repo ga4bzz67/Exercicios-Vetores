@@ -1,10 +1,10 @@
 numeros = [0,0,0,0,0,0,0,0,0,0]
 
 for i in range(len(numeros)):
-    numero = input(f"Digite o numero {i + 1}: ")
+    numero = input(f"Digite o {i + 1}º número: ")
 
     while not numero.isdigit():
-        numero = input(f"Número inválido, digite o numero {i + 1} novamente: ")
+        numero = input(f"Número inválido, digite o {i + 1}º número novamente: ")
     numeros[i] = int(numero)
 
 contador = 0

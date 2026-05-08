@@ -1,7 +1,7 @@
 numeros = [0,0,0,0,0,0,0,0,0,0]
 
 for i in range(len(numeros)):
-    numeros[i] = float(input(f"Digite o {i}° número: "))
+    numeros[i] = float(input(f"Digite o {i}º número: "))
 
 num_neg = 0
 num_pos = 0

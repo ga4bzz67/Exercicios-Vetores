@@ -1,6 +1,9 @@
 A = [0,0,0,0,0,0]
 
 for i in range(len(A)):
-    A[i] = int(input(f"Digite o número {i+1}: "))
+    numero = input(f"Digite o {i + 1}º número: ")
+    while not numero.isdigit():
+        numero = input(f"Digite o {i + 1}º número novamente: ")
+    A[i] = numero
 
 print(A)
